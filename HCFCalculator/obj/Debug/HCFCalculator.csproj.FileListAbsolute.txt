@@ -1,0 +1,7 @@
+C:\Users\aisha_ppxjc2l\source\repos\HCFCalculator\bin\Debug\HCFCalculator.exe.config
+C:\Users\aisha_ppxjc2l\source\repos\HCFCalculator\bin\Debug\HCFCalculator.exe
+C:\Users\aisha_ppxjc2l\source\repos\HCFCalculator\bin\Debug\HCFCalculator.pdb
+C:\Users\aisha_ppxjc2l\source\repos\HCFCalculator\obj\Debug\HCFCalculator.csproj.AssemblyReference.cache
+C:\Users\aisha_ppxjc2l\source\repos\HCFCalculator\obj\Debug\HCFCalculator.csproj.CoreCompileInputs.cache
+C:\Users\aisha_ppxjc2l\source\repos\HCFCalculator\obj\Debug\HCFCalculator.exe
+C:\Users\aisha_ppxjc2l\source\repos\HCFCalculator\obj\Debug\HCFCalculator.pdb
